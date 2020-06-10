@@ -1,4 +1,4 @@
-**Differences between python 2 and python 3 version**
+1)**Differences between python 2 and python 3 version**
 
 ->Many older libraries are built for python, which are not forwards compatible,whereas in python 3,many of today's developers are creating libraries strictly to use it.
 
