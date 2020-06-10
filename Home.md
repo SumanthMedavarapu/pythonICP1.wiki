@@ -1,0 +1,23 @@
+**Differences between python 2 and python 3 version**
+
+->Many older libraries are built for python, which are not forwards compatible,whereas in python 3,many of today's developers are creating libraries strictly to use it.
+
+->In python 2,strings are stored as ASCII by default,whereas in python 3,text strings are uni code by default.
+
+->In python 2 ,it rounds your calculation down to the nearest whole number, and in python 3,it gives us the expected result
+
+**Eg**:  python 2                       python 3
+
+      7/2=3                   7/2=3.5
+
+->In python 2,it rounds your calculation down to the nearest whole number ,whereas in python 3,this expression will result in expected result
+
+**Example:**  python 2                         python 3
+
+     print "WELCOME TO python"        print("WELCOME to python")
+
+
+
+
+
+ 
