@@ -15,9 +15,24 @@
 **Example:**  python 2                         python 3
 
      print "WELCOME TO python"        print("WELCOME to python")
-
-
 2)For reverse of a string i have used slice statement [::-1] means start at the end of the string and end at position 0, move with the step -1, which means one step backwards.
+
+![](https://github.com/SumanthMedavarapu/pythonICP1/blob/master/reverse.JPG)
+
+Here i have taken 2 inputs from user and converted to integer, and performed arithmetic operations
+
+![](https://github.com/SumanthMedavarapu/pythonICP1/blob/master/arith.JPG)
+
+3)In this,i have taken sentence from user,and used replace function to replace each "python" string occurrences with "pythons" as shown in following screenshot 
+
+![](https://github.com/SumanthMedavarapu/pythonICP1/blob/master/replace.JPG)
+
+
+
+
+
+
+
 
 
 
